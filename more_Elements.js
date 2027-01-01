@@ -4,3 +4,4 @@ elements.stardust = {
     category: "land",
     state: "solid"
 };
+alert("Stardust mod loaded!");
