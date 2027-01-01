@@ -1,6 +1,6 @@
 elements.stardust = {
     color: "#ffed24",
-    behavior.POWDER
+    behavior.POWDER,
     category: "land",
     state: "solid"
 };
