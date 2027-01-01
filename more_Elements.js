@@ -1,6 +1,1 @@
-elements.stardust = {
-    color: "#ffed24",
-    behavior: behaviors.POWDER,
-    category: "land",
-    state: "solid"
-};
+alert("MY MOD IS RUNNING!");
