@@ -1,7 +1,7 @@
-elements.fuming_stone = {
-    color: "#6e6e6e",
+elements.stardust = {
+    color: "#ffed24",
     behavior: [
-        "XX|CR:smoke%5|XX",
+        "XX|XX|XX",
         "XX|XX|XX",
         "XX|XX|XX"
     ],
